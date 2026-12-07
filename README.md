@@ -119,11 +119,11 @@ I mainly work with **TypeScript, Node.js, React, MongoDB, Docker, and distribute
 **Recent activity**
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#355](https://github.com/erxes/frontline-plugin/pull/355) in [erxes/frontline-plugin](https://github.com/erxes/frontline-plugin)
-2. 💪 Opened PR [#355](https://github.com/erxes/frontline-plugin/pull/355) in [erxes/frontline-plugin](https://github.com/erxes/frontline-plugin)
-3. 🎉 Merged PR [#342](https://github.com/erxes/frontline-plugin/pull/342) in [erxes/frontline-plugin](https://github.com/erxes/frontline-plugin)
-4. ℹ️ Labeled PR [#342](https://github.com/erxes/frontline-plugin/pull/342) in [erxes/frontline-plugin](https://github.com/erxes/frontline-plugin)
-5. ℹ️ Labeled PR [#342](https://github.com/erxes/frontline-plugin/pull/342) in [erxes/frontline-plugin](https://github.com/erxes/frontline-plugin)
+1. 🎉 Merged PR [#361](https://github.com/erxes/frontline-plugin/pull/361) in [erxes/frontline-plugin](https://github.com/erxes/frontline-plugin)
+2. ℹ️ Labeled PR [#361](https://github.com/erxes/frontline-plugin/pull/361) in [erxes/frontline-plugin](https://github.com/erxes/frontline-plugin)
+3. 💪 Opened PR [#361](https://github.com/erxes/frontline-plugin/pull/361) in [erxes/frontline-plugin](https://github.com/erxes/frontline-plugin)
+4. 🎉 Merged PR [#355](https://github.com/erxes/frontline-plugin/pull/355) in [erxes/frontline-plugin](https://github.com/erxes/frontline-plugin)
+5. 💪 Opened PR [#355](https://github.com/erxes/frontline-plugin/pull/355) in [erxes/frontline-plugin](https://github.com/erxes/frontline-plugin)
 <!--END_SECTION:activity-->
 
 ---
